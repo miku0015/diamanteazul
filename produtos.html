@@ -1,0 +1,168 @@
+<!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diamante Precioso — Joias</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="brand-link"><span class="logo-diamond">💎</span> <span class="store-name">Diamante Precioso</span></a>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="historia.html">História</a>
+      <a href="produtos.html">Joias</a>
+      <a href="vip.html">Torne-se VIP</a>
+      <button id="cart-btn-3" class="cart-btn" aria-label="Carrinho">Carrinho (<span id="cart-count-3">0</span>)</button>
+    </nav>
+  </header>  <main class="container products-page">
+    <h2 class="section-title">Nossas Joias</h2><section class="categories">
+  <h3>Aneis</h3>
+  <div class="gallery">
+    <figure class="floating-card product" data-id="anel-01" data-name="Anel Aurora" data-price="1299.00">
+      <img src="assets/aneis1.jpg" alt="Anel Aurora">
+      <figcaption>Anel Aurora</figcaption>
+      <p class="price">R$ 1.299,00</p>
+    </figure>
+
+    <figure class="floating-card product" data-id="anel-02" data-name="Anel Estrela" data-price="899.00">
+      <img src="assets/aneis2.jpg" alt="Anel Estrela">
+      <figcaption>Anel Estrela</figcaption>
+      <p class="price">R$ 899,00</p>
+    </figure>
+  </div>
+</section>
+
+<section class="categories">
+  <h3>Pulseiras</h3>
+  <div class="gallery">
+    <figure class="floating-card product" data-id="pulseira-01" data-name="Pulseira Luar" data-price="749.00">
+      <img src="assets/pulseiras1.jpg" alt="Pulseira Luar">
+      <figcaption>Pulseira Luar</figcaption>
+      <p class="price">R$ 749,00</p>
+    </figure>
+  </div>
+</section>
+
+<section class="categories">
+  <h3>Colares</h3>
+  <div class="gallery">
+    <figure class="floating-card product" data-id="colar-01" data-name="Colar Sereno" data-price="1599.00">
+      <img src="assets/colares1.jpg" alt="Colar Sereno">
+      <figcaption>Colar Sereno</figcaption>
+      <p class="price">R$ 1.599,00</p>
+    </figure>
+  </div>
+</section>
+
+<section class="categories">
+  <h3>Conjuntos</h3>
+  <div class="gallery">
+    <figure class="floating-card product" data-id="conjunto-01" data-name="Conjunto Imperial" data-price="3599.00">
+      <img src="assets/conjuntos1.jpg" alt="Conjunto Imperial">
+      <figcaption>Conjunto Imperial</figcaption>
+      <p class="price">R$ 3.599,00</p>
+    </figure>
+  </div>
+</section>
+
+  </main>  <footer class="site-footer">
+    <p><em>Obrigado por deixar a Diamante Precioso fazer parte das suas histórias.</em></p>
+  </footer>  <div id="cart-modal-2" class="cart-modal" aria-hidden="true">
+    <div class="cart-inner">
+      <h2>Seu Carrinho</h2>
+      <ul id="cart-items-2"></ul>
+      <p id="cart-total-2">Total: R$ 0,00</p>
+      <div class="cart-actions">
+        <button id="checkout-btn-2">Finalizar</button>
+        <button id="clear-cart-btn-2">Esvaziar</button>
+        <button id="close-cart-btn-2">Fechar</button>
+      </div>
+    </div>
+  </div>  <script src="js/script.js"></script></body>
+</html><!-- vip.html --><!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diamante Precioso — Torne-se VIP</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="brand-link"><span class="logo-diamond">💎</span> <span class="store-name">Diamante Precioso</span></a>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Início</a>
+      <a href="historia.html">História</a>
+      <a href="produtos.html">Joias</a>
+      <a href="vip.html">Torne-se VIP</a>
+      <button id="cart-btn-4" class="cart-btn" aria-label="Carrinho">Carrinho (<span id="cart-count-4">0</span>)</button>
+    </nav>
+  </header>  <main class="container vip-page">
+    <h2 class="section-title">Formulário — Torne-se Cliente VIP</h2>
+    <form class="floating-card vip-form" id="vip-form">
+      <div class="form-row">
+        <label>Nome completo<input type="text" name="nome" required></label>
+        <label>E-mail<input type="email" name="email" required></label>
+      </div><div class="form-row">
+    <label>Telefone<input type="tel" name="telefone"></label>
+    <label>Data de nascimento<input type="date" name="nascimento"></label>
+  </div>
+
+  <div class="form-row">
+    <label>Endereço (rua, número)<input type="text" name="endereco"></label>
+    <label>Cidade<input type="text" name="cidade"></label>
+  </div>
+
+  <div class="form-row">
+    <label>Estado/Província<input type="text" name="estado"></label>
+    <label>País<input type="text" name="pais"></label>
+  </div>
+
+  <div class="form-row">
+    <label>Preferências (selecione todas as que interessam)</label>
+    <div class="checkboxes">
+      <label><input type="checkbox" name="pref" value="aneis"> Anéis</label>
+      <label><input type="checkbox" name="pref" value="pulseiras"> Pulseiras</label>
+      <label><input type="checkbox" name="pref" value="colares"> Colares</label>
+      <label><input type="checkbox" name="pref" value="conjuntos"> Conjuntos</label>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <label>Opções de contato preferidas
+      <select name="contato">
+        <option value="email">E-mail</option>
+        <option value="telefone">Telefone</option>
+        <option value="whatsapp">WhatsApp</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="form-row">
+    <label>Data preferida para atendimento (se aplicável)<input type="date" name="data_atendimento"></label>
+  </div>
+
+  <div class="form-row">
+    <label>Observações / Comentários<textarea name="observacoes" rows="4"></textarea></label>
+  </div>
+
+  <div class="form-actions">
+    <button type="submit">Enviar cadastro</button>
+    <button type="reset">Limpar</button>
+  </div>
+</form>
+
+  </main>  <footer class="site-footer">
+    <p><em>Obrigado por deixar a Diamante Precioso fazer parte das suas histórias.</em></p>
+  </footer>  <script src="js/script.js"></script></body>
+</html>
